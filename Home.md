@@ -10,7 +10,7 @@ https://github.com/Heltec-Aaron-Lee/WiFi_Kit_series/blob/master/esp32/libraries/
 
 Important tips:
 * Change Upload speed on Arduino INE to 11200 (check pic below)
-* Select Wifi Kit 32 (again, how to do this, watch the video about Heltec ESP32 OLED Wifi Kit (link above))
+* Select Wifi Kit 32 Arduino INE
 
 * Before uploading to the board, you need to do the following:
 	1. Press and hold RESET
