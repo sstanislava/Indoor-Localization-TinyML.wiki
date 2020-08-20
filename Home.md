@@ -1,0 +1,22 @@
+Welcome to the Indoor-Localization-TinyML wiki!
+
+I'm working with Heltec ESP32 OLED Wifi Kit. A nice introduction can be found at:
+https://www.youtube.com/watch?v=dk-01OpKYuQ
+
+To enable BLE  on the ESP32, downloaded sketch (.ino) from:
+https://github.com/Heltec-Aaron-Lee/WiFi_Kit_series/blob/master/esp32/libraries/BLE/examples/BLE_iBeacon/BLE_iBeacon.ino
+
+Important tips:
+* Change Upload speed on Arduino INE to 11200 (check pic below)
+* Select Wifi Kit 32 (again, how to do this, watch the video about Heltec ESP32 OLED Wifi Kit (link above))
+
+* Before uploading to the board, you need to do the following:
+	1. Press and hold RESET
+	2. Press and release BOOT
+	3. Release the RESET
+        Start programming.
+* Change iBEACON rate to 1 sec:
+        #define GPIO_DEEP_SLEEP_DURATION     1  // sleep x seconds and then wake up
+
+
+ 
