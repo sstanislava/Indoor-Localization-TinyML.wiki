@@ -5,7 +5,7 @@ I'm working with Heltec ESP32 OLED Wifi Kit.
 A nice introduction can be found at:
 https://www.youtube.com/watch?v=dk-01OpKYuQ
 
-To enable BLE  on the ESP32, downloaded sketch (.ino) from:
+To enable BLE on the ESP32, downloaded sketch (.ino) from:
 https://github.com/Heltec-Aaron-Lee/WiFi_Kit_series/blob/master/esp32/libraries/BLE/examples/BLE_iBeacon/BLE_iBeacon.ino
 
 Important tips:
