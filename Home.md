@@ -1,6 +1,7 @@
 Welcome to the Indoor-Localization-TinyML wiki!
 
 I'm working with Heltec ESP32 OLED Wifi Kit. 
+
 A nice introduction can be found at:
 https://www.youtube.com/watch?v=dk-01OpKYuQ
 
