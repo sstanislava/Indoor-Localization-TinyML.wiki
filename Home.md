@@ -21,4 +21,4 @@ Important tips:
         #define GPIO_DEEP_SLEEP_DURATION     1  // sleep x seconds and then wake up
 
 
- 
+ ![](https://github.com/sstanislava/Indoor-Localization-TinyML/blob/master/esp32.png)
